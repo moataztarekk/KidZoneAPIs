@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAzEw0xsXwWESuGNa/En1+qAAAAAACAAAAAAAQZgAAAAEAACAAAABKztEsI3OrvNwQRpIdBsS3dOSu2Yv2856y1iEySz9VVAAAAAAOgAAAAAIAACAAAAChZLxDEWY7sw6VUEoarYv2uoyfZ234g0rRXXS6ob8/9SAAAABefNbYR/rygbXEoEbVPPdQQAYxTASDHIqVtDhAdUcbN0AAAACQbWaDHzx4+1YdWe3LsfAA1Tk2LZANbnpRWU8BHHdlonX5YrJDUmqGth0ys2YCp6jqUo6SclcB9C6Eqdo9M/Wd</EncryptedPassword>
+    <History>True|2025-08-09T13:58:14.8033476Z||;True|2025-08-08T21:08:33.1793029+02:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="KidZoneCS">
+      <Value>Server=db25049.databaseasp.net%3b Database=db25049%3b User Id=db25049%3b Password=S%25e8=z3RL+o9%3b Encrypt=False%3b MultipleActiveResultSets=True%3b</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+  <ItemGroup>
+    <EFMigrations Include="KidZone.API.Data.DataContext">
+      <Value>Server=db25049.databaseasp.net%3b Database=db25049%3b User Id=db25049%3b Password=S%25e8=z3RL+o9%3b Encrypt=False%3b MultipleActiveResultSets=True%3b</Value>
+    </EFMigrations>
+  </ItemGroup>
+</Project>

@@ -1,16 +1,6 @@
 [
   {
     "ContainingType": "KidZone.API.Controllers.AuthController",
-    "Method": "AdminOnly",
-    "RelativePath": "api/Auth/admin",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "KidZone.API.Controllers.AuthController",
     "Method": "Login",
     "RelativePath": "api/Auth/login",
     "HttpMethod": "POST",
@@ -23,16 +13,6 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "KidZone.API.Controllers.AuthController",
-    "Method": "ParentOnly",
-    "RelativePath": "api/Auth/parent",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
     "ReturnTypes": []
   },
   {

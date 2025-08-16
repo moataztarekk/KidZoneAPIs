@@ -27,6 +27,22 @@ namespace KidZone.API
 
             var builder = WebApplication.CreateBuilder(args);
 
+
+            var MyAllowSpecificOrigins = "_myAllowSpecificOrigins";
+
+            builder.Services.AddCors(options =>
+            {
+                options.AddPolicy(name: MyAllowSpecificOrigins,
+                    policy =>
+                    {
+                        policy
+                            .WithOrigins("http://localhost:4200")
+                            .AllowAnyHeader()
+                            .AllowAnyMethod()
+                            .AllowCredentials();
+                    });
+            });
+
             builder.Services.AddScoped<SomeService>();
             builder.Services.AddHttpContextAccessor();
             //enum store as string
@@ -116,6 +132,9 @@ namespace KidZone.API
 
             app.UseSwagger();
             app.UseSwaggerUI();
+
+            app.UseCors(MyAllowSpecificOrigins);
+
             app.UseHttpsRedirection();
 
             app.UseAuthentication();

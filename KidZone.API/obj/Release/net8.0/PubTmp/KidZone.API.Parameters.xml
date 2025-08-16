@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="IIS Web Application Name" description="" value="site33454" tags="IisApp">
+    <parameterEntry kind="ProviderPath" scope="IisApp" match="^C:\\Back-end\\ITI\ Graduation\ Project\\KidZone\\KidZone\.API\\obj\\Release\\net8\.0\\PubTmp\\Out\\$" />
+  </parameter>
+  <parameter name="KidZone.API.Data.DataContext" description="" value="Server=db25049.databaseasp.net; Database=db25049; User Id=db25049; Password=S%e8=z3RL+o9; Encrypt=False; MultipleActiveResultSets=True;" tags="dbfullsql">
+    <parameterEntry kind="ProviderPath" scope="dbfullsql" match="^C:\\Back-end\\ITI\ Graduation\ Project\\KidZone\\KidZone\.API\\obj\\Release\\net8\.0\\PubTmp\\EFSQLScripts\\KidZone\.API\.Data\.DataContext\.sql$" />
+  </parameter>
+</parameters>

@@ -190,7 +190,6 @@ C:\Back-end\ITI Graduation Project\KidZone\KidZone.API\obj\Debug\net8.0\staticwe
 C:\Back-end\ITI Graduation Project\KidZone\KidZone.API\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Back-end\ITI Graduation Project\KidZone\KidZone.API\obj\Debug\net8.0\staticwebassets.development.json
 C:\Back-end\ITI Graduation Project\KidZone\KidZone.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-C:\Back-end\ITI Graduation Project\KidZone\KidZone.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Back-end\ITI Graduation Project\KidZone\KidZone.API\obj\Debug\net8.0\KidZone..2415F06A.Up2Date
 C:\Back-end\ITI Graduation Project\KidZone\KidZone.API\obj\Debug\net8.0\KidZone.API.dll
 C:\Back-end\ITI Graduation Project\KidZone\KidZone.API\obj\Debug\net8.0\refint\KidZone.API.dll
@@ -198,3 +197,4 @@ C:\Back-end\ITI Graduation Project\KidZone\KidZone.API\obj\Debug\net8.0\KidZone.
 C:\Back-end\ITI Graduation Project\KidZone\KidZone.API\obj\Debug\net8.0\KidZone.API.genruntimeconfig.cache
 C:\Back-end\ITI Graduation Project\KidZone\KidZone.API\obj\Debug\net8.0\ref\KidZone.API.dll
 C:\Back-end\ITI Graduation Project\KidZone\KidZone.API\obj\Debug\net8.0\KidZone.API.sourcelink.json
+C:\Back-end\ITI Graduation Project\KidZone\KidZone.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
